@@ -2,6 +2,12 @@
 
 JustWiki follows [Semantic Versioning](https://semver.org/). See "Versioning" in the README for what 1.x promises not to break.
 
+## Unreleased
+
+### Fixed
+
+- @mentions of usernames with a dot, such as the `john.doe` an invite or SSO sign-in derives from an email address, now notify that user. Before, the dot ended the name, so `@john.doe` notified `john` or nobody. Deactivated users no longer get mention notifications or show up in the @ suggestions.
+
 ## 1.2.0
 
 Upgrading from 1.1 needs only the new image. The one database migration runs on startup, after the usual pre-upgrade backup.
